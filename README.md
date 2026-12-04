@@ -1,8 +1,7 @@
 # RideOn Bike Taxi Dispatch
 
 A small Spring Boot + React demo for rider bookings, captain dispatch, OTP ride starts,
-and captain earnings. It is intentionally an unauthenticated college demo; do not expose
-it to the public internet or use it for real payments.
+and captain earnings. 
 
 ## Run locally
 
